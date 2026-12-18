@@ -1,0 +1,6 @@
+{
+  "name": "CareBridge",
+  "description": "Home-based elder care coordination and daily assistance platform for family caregivers with local SQLite privacy storage and Gemini AI shift handover briefs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
